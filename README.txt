@@ -1,14 +1,31 @@
-Put these two files in this "assets" folder before publishing:
+FAHAD IBNE RAHMAN — COMPLETE WEBSITE DEPLOYMENT
 
-1. profile.png        -> your photo (square works best, e.g. 500x500px)
-2. Fahad-Ibne-Rahman-CV.pdf  -> your CV as a PDF (for the "CV" link in the nav bar)
+This archive contains the complete static academic website for
+https://fahadibnerahman.github.io/. It is based on the supplied
+Fahad-Ibne-Rahman-CV(1).pdf (December 2026) and existing GitHub repository.
 
-Optional (Gallery page — drop in photos with these exact filenames and they'll appear with their captions automatically):
-gallery-01.jpg -> Best Presenter Award, SNM-TransNet, IEEE QPAIN 2026
-gallery-02.jpg -> Best Presenter Award, FocalNet, IEEE QPAIN 2026
-gallery-03.jpg -> Best Abstract Award, IEEE CS BDC Summer Symposium 2025
-gallery-04.jpg -> Bio-Imaging Research Lab, Islamic University, Bangladesh
-gallery-05.jpg -> Conference Presentation, IEEE QPAIN 2025
-gallery-06.jpg -> Campus, Islamic University, Bangladesh
+DEPLOYMENT
+1. Make a backup of the current repository.
+2. Extract this archive.
+3. Upload the six HTML files into the repository root (replace matching files).
+   Upload the entire contents of assets/ into the existing assets/ folder.
+   The archive's index.html belongs at the root, not in a new nested folder.
+4. Commit to the main branch and allow GitHub Pages to finish deploying.
+5. Refresh the site and check Home, Publications, Research, Honors & Awards,
+   Research Lab, CV, and Gallery.
 
-Repo name for GitHub Pages: FahadIbneRahman.github.io
+NOTES
+- The CV is the exact supplied PDF, renamed to the existing public CV path.
+  It includes the phone number shown in that CV; remove it from a public
+  CV version first if you do not wish to publish it.
+- Gallery photos and the original portrait/lab photo are preserved byte-for-byte.
+  Display images use small WebP previews. Gallery and research figures open
+  full-size originals on request.
+- Research diagrams for shared papers were reused from the previously supplied
+  figures. The thesis image is labeled as related FPVT-UNet architecture, not
+  claimed to be the final FPVT-UNet++ diagram. The VSL-Arc architecture figure is the original image extracted from the
+  supplied undergraduate presentation (slide 9).
+- Unpublished figures are included for your review before deploying. Ensure
+  coauthors approve their public display if necessary.
+- All internal asset paths were checked against the included files; no hosted
+  external images or scripts are required.
